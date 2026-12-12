@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFD on the Desktop: A Practical Guide for Small Robotics Teams — Free audiobook + PDF</title>
+<meta name="description" content="Free audiobook + PDF: a practical guide to desktop CFD for small robotics teams. 11 chapters, about 2 h 10 min of narration, 57-page PDF, CC BY 4.0.">
+<link rel="canonical" href="https://poseidonrobotics2024.github.io/cfd-on-the-desktop/">
+<meta name="theme-color" content="#0b2e4f">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="Poseidon Robotics">
+<meta property="og:title" content="CFD on the Desktop: A Practical Guide for Small Robotics Teams">
+<meta property="og:description" content="Free audiobook + PDF for small robotics teams. CC BY 4.0.">
+<meta property="og:url" content="https://poseidonrobotics2024.github.io/cfd-on-the-desktop/">
+<meta property="og:image" content="https://poseidonrobotics2024.github.io/cfd-on-the-desktop/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cover of CFD on the Desktop: A Practical Guide for Small Robotics Teams. Free audiobook and PDF.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CFD on the Desktop: A Practical Guide for Small Robotics Teams">
+<meta name="twitter:description" content="Free audiobook + PDF for small robotics teams. CC BY 4.0.">
+<meta name="twitter:image" content="https://poseidonrobotics2024.github.io/cfd-on-the-desktop/assets/og-image.png">
+<meta name="twitter:image:alt" content="Cover of CFD on the Desktop: A Practical Guide for Small Robotics Teams. Free audiobook and PDF.">
+<link rel="icon" href="assets/cover.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Audiobook", "name": "CFD on the Desktop: A Practical Guide for Small Robotics Teams", "inLanguage": "en", "author": {"@type": "Organization", "name": "Poseidon Robotics", "url": "https://poseidonrov.com"}, "readBy": {"@type": "Person", "name": "AI voice (Kokoro af_heart)"}, "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "image": "https://poseidonrobotics2024.github.io/cfd-on-the-desktop/assets/og-image.png", "url": "https://poseidonrobotics2024.github.io/cfd-on-the-desktop/", "description": "Free audiobook + PDF: a practical guide to desktop CFD for small robotics teams. 11 chapters, about 2 h 10 min of narration, 57-page PDF, CC BY 4.0."}<\/script>
+<style>
+:root{--navy:#0b2e4f;--navy2:#08233d;--accent:#3db8db;--ink:#14212e;--muted:#4a5b6b;--bg:#f4f7fa;--card:#fff;--line:#d5dee7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:18px/1.6 "Source Sans 3","Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.6rem 1rem;z-index:10}
+.skip:focus{left:0}
+a{color:#0a5f82}
+a:focus-visible,button:focus-visible,audio:focus-visible{outline:3px solid #ffb703;outline-offset:3px;border-radius:4px}
+header.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:48px}
+.hero img{width:100%;height:auto;border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.45);display:block}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem;margin:0 0 .4rem}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:0 0 .4rem}
+.sub{font-size:clamp(1.15rem,2.6vw,1.5rem);color:#bee4f5;margin:0 0 1rem}
+.hero p.blurb{max-width:60ch;color:#e6f2f9;margin:0 0 1.4rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:.75rem 1.2rem;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--accent);min-height:44px}
+.btn.primary{background:var(--accent);color:#04202f}
+.btn.primary:hover{background:#6fd0ec}
+.btn.ghost{color:#fff;background:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+main{padding:36px 0 20px}
+section{margin:0 0 40px}
+h2{font-size:1.7rem;margin:0 0 .6rem;color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card h3{margin:.1rem 0 .4rem;font-size:1.15rem;color:var(--navy)}
+.card p,.card ul{margin:.3rem 0}
+.card ul{padding-left:1.2rem}
+ol.chapters{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.chapter{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.chead{display:flex;align-items:baseline;gap:12px}
+.chead h3{margin:0;font-size:1.1rem;flex:1;line-height:1.3}
+.num{background:var(--navy);color:#fff;border-radius:50%;min-width:2rem;height:2rem;display:inline-flex;align-items:center;justify-content:center;font-weight:700;flex:none;align-self:center}
+.len{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+audio{width:100%;margin:.6rem 0 .2rem;display:block}
+.dl{font-size:.95rem}
+.note{background:#e8f4fa;border-left:5px solid var(--accent);padding:14px 18px;border-radius:6px}
+footer{background:var(--navy);color:#dbe9f2;padding:28px 0;font-size:.95rem}
+footer a{color:#9fdcf2}
+footer p{margin:.3rem 0}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;gap:24px;padding-top:28px;padding-bottom:32px}.hero img{max-width:260px}.chead{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="hero">
+  <div class="wrap">
+    <img src="assets/cover.jpg" width="900" height="900" alt="Book cover: CFD on the Desktop, a practical guide for small robotics teams. Audiobook with AI-generated narration.">
+    <div>
+      <p class="eyebrow">Free audiobook + PDF</p>
+      <h1>CFD on the Desktop</h1>
+      <p class="sub">A Practical Guide for Small Robotics Teams</p>
+      <p class="blurb">Can one Linux desktop, free open-source software and an AI assistant stand in for expensive commercial CFD? This book walks through a real propeller benchmark, caveats included, and shows how to get started and how to check your own results. About 2 h 10 min of narration, plus a 57-page companion PDF.</p>
+      <div class="btns">
+        <a class="btn primary" href="#chapters">Listen now</a>
+        <a class="btn ghost" href="book/CFD_on_the_Desktop_v2.pdf">Download the PDF (1.7 MB)</a>
+        <a class="btn ghost" href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2.m4b">Full audiobook (M4B)</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+    <section aria-labelledby="about">
+      <h2 id="about">About the book</h2>
+      <div class="cards">
+        <div class="card"><h3>Who it is for</h3><p>Engineers at small robotics and hardware companies without a full-time CFD analyst, who want to know when to trust a simulation and when not to.</p></div>
+        <div class="card"><h3>What is inside</h3><ul><li>CFD fundamentals, solvers and turbulence</li><li>Propeller and thruster setup</li><li>A worked Potsdam Propeller benchmark</li><li>OpenFOAM, Ansys, STAR-CCM+ compared</li><li>Costs and a getting-started guide</li></ul></div>
+        <div class="card"><h3>Good to know</h3><p>An educational overview, not a validation report or buying guide. The benchmark results are simulations compared with published experiment data, not a tank test. Validate your own cases.</p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="chapters">
+      <h2 id="chapters">Listen: 11 chapters</h2>
+      <ol class="chapters">
+      <li class="chapter" id="chapter-1">
+        <div class="chead"><span class="num" aria-hidden="true">1</span>
+          <h3>Introduction: Why This Book, and Who It Is For</h3><span class="len"><span class="sr">Length </span>5:56</span></div>
+        <audio controls preload="none" src="chapters/01_Chapter_One.mp3" aria-label="Chapter 1: Introduction: Why This Book, and Who It Is For"></audio>
+        <a class="dl" href="chapters/01_Chapter_One.mp3" download>Download MP3 <span class="sr">for chapter 1</span> (5.7 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-2">
+        <div class="chead"><span class="num" aria-hidden="true">2</span>
+          <h3>What CFD Is</h3><span class="len"><span class="sr">Length </span>10:59</span></div>
+        <audio controls preload="none" src="chapters/02_Chapter_Two.mp3" aria-label="Chapter 2: What CFD Is"></audio>
+        <a class="dl" href="chapters/02_Chapter_Two.mp3" download>Download MP3 <span class="sr">for chapter 2</span> (10.5 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-3">
+        <div class="chead"><span class="num" aria-hidden="true">3</span>
+          <h3>How Solvers Work</h3><span class="len"><span class="sr">Length </span>16:05</span></div>
+        <audio controls preload="none" src="chapters/03_Chapter_Three.mp3" aria-label="Chapter 3: How Solvers Work"></audio>
+        <a class="dl" href="chapters/03_Chapter_Three.mp3" download>Download MP3 <span class="sr">for chapter 3</span> (15.4 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-4">
+        <div class="chead"><span class="num" aria-hidden="true">4</span>
+          <h3>Setting Up Propeller and Thruster Simulations</h3><span class="len"><span class="sr">Length </span>14:21</span></div>
+        <audio controls preload="none" src="chapters/04_Chapter_Four.mp3" aria-label="Chapter 4: Setting Up Propeller and Thruster Simulations"></audio>
+        <a class="dl" href="chapters/04_Chapter_Four.mp3" download>Download MP3 <span class="sr">for chapter 4</span> (13.8 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-5">
+        <div class="chead"><span class="num" aria-hidden="true">5</span>
+          <h3>Where Errors Come From</h3><span class="len"><span class="sr">Length </span>10:58</span></div>
+        <audio controls preload="none" src="chapters/05_Chapter_Five.mp3" aria-label="Chapter 5: Where Errors Come From"></audio>
+        <a class="dl" href="chapters/05_Chapter_Five.mp3" download>Download MP3 <span class="sr">for chapter 5</span> (10.5 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-6">
+        <div class="chead"><span class="num" aria-hidden="true">6</span>
+          <h3>A Worked Benchmark: The Potsdam Propeller on One Desktop</h3><span class="len"><span class="sr">Length </span>15:20</span></div>
+        <audio controls preload="none" src="chapters/06_Chapter_Six.mp3" aria-label="Chapter 6: A Worked Benchmark: The Potsdam Propeller on One Desktop"></audio>
+        <a class="dl" href="chapters/06_Chapter_Six.mp3" download>Download MP3 <span class="sr">for chapter 6</span> (14.7 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-7">
+        <div class="chead"><span class="num" aria-hidden="true">7</span>
+          <h3>OpenFOAM: The Open Toolbox</h3><span class="len"><span class="sr">Length </span>12:27</span></div>
+        <audio controls preload="none" src="chapters/07_Chapter_Seven.mp3" aria-label="Chapter 7: OpenFOAM: The Open Toolbox"></audio>
+        <a class="dl" href="chapters/07_Chapter_Seven.mp3" download>Download MP3 <span class="sr">for chapter 7</span> (11.9 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-8">
+        <div class="chead"><span class="num" aria-hidden="true">8</span>
+          <h3>The Ansys Family: Fluent and CFX</h3><span class="len"><span class="sr">Length </span>11:42</span></div>
+        <audio controls preload="none" src="chapters/08_Chapter_Eight.mp3" aria-label="Chapter 8: The Ansys Family: Fluent and CFX"></audio>
+        <a class="dl" href="chapters/08_Chapter_Eight.mp3" download>Download MP3 <span class="sr">for chapter 8</span> (11.2 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-9">
+        <div class="chead"><span class="num" aria-hidden="true">9</span>
+          <h3>STAR-CCM+, SolidWorks Flow Simulation, and Other Approaches</h3><span class="len"><span class="sr">Length </span>10:43</span></div>
+        <audio controls preload="none" src="chapters/09_Chapter_Nine.mp3" aria-label="Chapter 9: STAR-CCM+, SolidWorks Flow Simulation, and Other Approaches"></audio>
+        <a class="dl" href="chapters/09_Chapter_Nine.mp3" download>Download MP3 <span class="sr">for chapter 9</span> (10.3 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-10">
+        <div class="chead"><span class="num" aria-hidden="true">10</span>
+          <h3>Cost, Learning, Support, Scaling, and the AI-Assisted Desktop</h3><span class="len"><span class="sr">Length </span>13:31</span></div>
+        <audio controls preload="none" src="chapters/10_Chapter_Ten.mp3" aria-label="Chapter 10: Cost, Learning, Support, Scaling, and the AI-Assisted Desktop"></audio>
+        <a class="dl" href="chapters/10_Chapter_Ten.mp3" download>Download MP3 <span class="sr">for chapter 10</span> (13.0 MB)</a>
+      </li>
+      <li class="chapter" id="chapter-11">
+        <div class="chead"><span class="num" aria-hidden="true">11</span>
+          <h3>Getting Started with an AI-Assisted Desktop CFD Workflow</h3><span class="len"><span class="sr">Length </span>8:31</span></div>
+        <audio controls preload="none" src="chapters/11_Chapter_Eleven.mp3" aria-label="Chapter 11: Getting Started with an AI-Assisted Desktop CFD Workflow"></audio>
+        <a class="dl" href="chapters/11_Chapter_Eleven.mp3" download>Download MP3 <span class="sr">for chapter 11</span> (8.2 MB)</a>
+      </li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="downloads">
+      <h2 id="downloads">Downloads</h2>
+      <div class="cards">
+        <div class="card"><h3>PDF book</h3><p>57 pages with figures, tables, a printable checklist and linked references.</p><p><a class="btn primary" href="book/CFD_on_the_Desktop_v2.pdf">Download PDF (1.7 MB)</a></p></div>
+        <div class="card"><h3>Full audiobook</h3><p>One M4B file with chapter markers, for audiobook apps.</p><p><a class="btn primary" href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2.m4b">Download M4B (95.8 MB)</a></p></div>
+        <div class="card"><h3>MP3 parts</h3><p>Five longer MP3 files, 22 to 33 minutes each.</p><ul>
+<li><a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2_Part1_of_5.mp3">Part 1 of 5 (MP3)</a></li>
+<li><a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2_Part2_of_5.mp3">Part 2 of 5 (MP3)</a></li>
+<li><a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2_Part3_of_5.mp3">Part 3 of 5 (MP3)</a></li>
+<li><a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2_Part4_of_5.mp3">Part 4 of 5 (MP3)</a></li>
+<li><a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2_Part5_of_5.mp3">Part 5 of 5 (MP3)</a></li>
+</ul></div>
+        <div class="card"><h3>All chapters</h3><p>Every chapter MP3 in one zip.</p><p><a class="btn primary" href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/download/v2.0/CFD_on_the_Desktop_v2_chapters_mp3.zip">Download ZIP</a></p><p><a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/releases/tag/v2.0">All files on GitHub</a></p></div>
+      </div>
+    </section>
+
+    <section aria-labelledby="ai">
+      <h2 id="ai">About the AI narration</h2>
+      <p class="note">The narration uses an AI-generated voice: <a href="https://huggingface.co/hexgrad/Kokoro-82M">Kokoro-82M</a>, an open-source text-to-speech model (Apache-2.0 license), voice "af_heart". The text was drafted with the help of AI assistants and reviewed by people.</p>
+    </section>
+
+    <section aria-labelledby="license">
+      <h2 id="license">License and credit</h2>
+      <p>© Poseidon Robotics 2026. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. You may share and adapt it, including commercially, with credit to Poseidon Robotics, a link to the license, and a note of any changes. Product names are trademarks of their owners; no endorsement is implied.</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong>Poseidon Robotics — <a href="https://poseidonrov.com">poseidonrov.com</a></strong></p>
+    <p><a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop">Source on GitHub</a> · <a href="https://github.com/PoseidonRobotics2024/cfd-on-the-desktop/blob/main/LICENSE">License text</a></p>
+  </div>
+</footer>
+<script>
+// Play the next chapter automatically when one finishes (optional enhancement).
+(function(){var a=[].slice.call(document.querySelectorAll('.chapter audio'));
+a.forEach(function(el,i){el.addEventListener('play',function(){a.forEach(function(o){if(o!==el)o.pause();});});
+el.addEventListener('ended',function(){if(a[i+1]){a[i+1].play();}});});})();
+<\/script>
+</body>
+</html>
